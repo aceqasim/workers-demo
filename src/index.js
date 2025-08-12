@@ -9,7 +9,11 @@
  */
 
 export default {
+
 	async fetch(request, env, ctx) {
-		return new Response('Hello World!');
+		const apiUUrl = "https://dummyjson.com/c/19a5-be0e-4953-9867"
+		const response = await fetch(apiUUrl)
+
+		return response;
 	},
 };
